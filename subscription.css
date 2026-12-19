@@ -1,0 +1,5 @@
+.plans { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; margin-bottom:16px; }
+.plan { display:flex; flex-direction:column; gap:8px; margin:0; }
+.plan.current { border:2px solid var(--blue); }
+.plan .price { font-size:1.7rem; font-weight:800; }
+.plan .btn { margin-top:auto; }

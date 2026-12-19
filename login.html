@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.login">Login · TweetAlert</title>
+  <link rel="stylesheet" href="/shared/common.css">
+</head>
+<body>
+<main>
+  <header class="page"><h1 data-i18n="auth.welcome"></h1><p class="muted" data-i18n="auth.tagline"></p></header>
+  <form class="card" id="login">
+    <h2 data-i18n="auth.login"></h2>
+    <label><span data-i18n="auth.identifier"></span><input name="identifier" autocomplete="username" required></label>
+    <label><span data-i18n="auth.password"></span><input name="password" type="password" autocomplete="current-password" required></label>
+    <div class="row"><button class="btn" data-i18n="auth.login"></button>
+      <a href="/Task_03_Forgot_Password/index.html" data-i18n="nav.password"></a></div>
+  </form>
+  <form class="card" id="register">
+    <h2 data-i18n="auth.register"></h2>
+    <label><span data-i18n="auth.name"></span><input name="name" maxlength="60" autocomplete="name" required></label>
+    <label><span data-i18n="auth.username"></span><input name="username" pattern="[A-Za-z0-9_]{3,20}" required></label>
+    <label><span data-i18n="auth.email"></span><input name="email" type="email" autocomplete="email" required></label>
+    <label><span data-i18n="auth.mobile"></span><input name="mobile" type="tel" placeholder="+919876543210" autocomplete="tel" required></label>
+    <label><span data-i18n="auth.password"></span><input name="password" type="password" minlength="8" maxlength="72" autocomplete="new-password" required></label>
+    <button class="btn" data-i18n="auth.register"></button>
+  </form>
+</main>
+<script type="module" src="/shared/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+.timer { font-variant-numeric:tabular-nums; font-size:1.4rem; font-weight:700; }
+.recording .timer { color:var(--danger); }
+.recording .timer::before { content:"● "; animation:blink 1s steps(2) infinite; }
+@keyframes blink { 50% { opacity:.2; } }
+.drop { margin-top:16px; border:2px dashed var(--line); border-radius:12px; padding:14px; }
+.drop:focus-within { border-color:var(--blue); }

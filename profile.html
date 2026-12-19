@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.profile">Profile · TweetAlert</title>
+  <link rel="stylesheet" href="/shared/common.css">
+  <link rel="stylesheet" href="/Task_01_Notifications/notifications.css">
+  <link rel="stylesheet" href="/Task_06_Login_History/login-history.css">
+</head>
+<body>
+<main>
+  <header class="page"><h1 data-i18n="nav.profile"></h1></header>
+  <section class="card"><h2 id="name"></h2><p class="muted" id="details"></p></section>
+  <section class="card"><h2 data-i18n="profile.subscription"></h2><p id="plan"></p>
+    <a href="/Task_04_Subscriptions/index.html" data-i18n="nav.subscriptions"></a></section>
+  <section class="card" data-notification-settings></section>
+  <section class="card"><h2 data-i18n="nav.history"></h2><div id="history-root"></div></section>
+</main>
+<script type="module" src="/shared/profile.js"></script>
+</body>
+</html>
